@@ -1,0 +1,68 @@
+{
+  "id": "io.github.racklord.atmoscuebook",
+  "version": "1.0.0",
+  "name": "Atmos Cuebook",
+  "description": "Home theater demo scenes with approximate cue times. Movie catalogs only. Bring your own playback source. Scene guide at https://racklord.github.io/atmos-cuebook/",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "id": "cuebook-all",
+      "type": "movie",
+      "name": "Top Atmos Movies",
+      "showInHome": true
+    },
+    {
+      "id": "cuebook-demo",
+      "type": "movie",
+      "name": "10-minute demo",
+      "showInHome": false
+    },
+    {
+      "id": "cuebook-vote",
+      "type": "movie",
+      "name": "Atmos · AVForums vote",
+      "showInHome": false
+    },
+    {
+      "id": "cuebook-threads",
+      "type": "movie",
+      "name": "Atmos · Reddit favorites",
+      "showInHome": false
+    },
+    {
+      "id": "cuebook-height",
+      "type": "movie",
+      "name": "Atmos · Overhead",
+      "showInHome": false
+    },
+    {
+      "id": "cuebook-motion",
+      "type": "movie",
+      "name": "Atmos · Surround movement",
+      "showInHome": false
+    },
+    {
+      "id": "cuebook-bass",
+      "type": "movie",
+      "name": "Atmos · Deep bass",
+      "showInHome": false
+    },
+    {
+      "id": "cuebook-detail",
+      "type": "movie",
+      "name": "Atmos · Quiet detail",
+      "showInHome": false
+    },
+    {
+      "id": "cuebook-music",
+      "type": "movie",
+      "name": "Atmos · Music & vocals",
+      "showInHome": false
+    }
+  ]
+}

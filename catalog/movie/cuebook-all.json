@@ -1,0 +1,264 @@
+{
+  "metas": [
+    {
+      "id": "tt1856101",
+      "name": "Blade Runner 2049",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1856101/img",
+      "background": "https://images.metahub.space/background/medium/tt1856101/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:00:00 · Flight over the solar fields. Feel the first low notes settle, then separate the engine from the score as the aircraft crosses the fields. Start before the eye opens. Keep the volume modest through the first bass hit."
+    },
+    {
+      "id": "tt1677720",
+      "name": "Ready Player One",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1677720/img",
+      "background": "https://images.metahub.space/background/medium/tt1677720/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "00:12:24 · The first race. Follow the cars from the sides to the front. Listen for the coins scattering after a crash. Select English Atmos manually. The US UHD can start in DTS-HD MA 5.1."
+    },
+    {
+      "id": "tt6644200",
+      "name": "A Quiet Place",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt6644200/img",
+      "background": "https://images.metahub.space/background/medium/tt6644200/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "00:58:40 · The bathtub. Listen for the small movements in the room just before the fireworks break the silence. Intense childbirth and peril. For a different passage, try the basement near 00:47:45."
+    },
+    {
+      "id": "tt1745960",
+      "name": "Top Gun: Maverick",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1745960/img",
+      "background": "https://images.metahub.space/background/medium/tt1745960/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "00:08:00 · Darkstar takeoff. Watch the guard shack. Follow the jet as the rumble builds, sweeps overhead and falls away. Seek back to 00:05:43 for the full setup. The mission near 01:34:50 ranked 11th on Reddit."
+    },
+    {
+      "id": "tt1392190",
+      "name": "Mad Max: Fury Road",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1392190/img",
+      "background": "https://images.metahub.space/background/medium/tt1392190/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "00:00:00 · Voices in the desert. Close your eyes for the first voices. Notice how their positions shift before the engine takes over. The AVS Forum demo index lists this opening in TrueHD Atmos."
+    },
+    {
+      "id": "tt0120815",
+      "name": "Saving Private Ryan",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0120815/img",
+      "background": "https://images.metahub.space/background/medium/tt0120815/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "description": "00:04:30 · Omaha Beach. Compare the sound above the waves with the underwater perspective. Listen for separate paths through the landing craft. Graphic combat and abrupt gunfire. Use the Atmos UHD."
+    },
+    {
+      "id": "tt1160419",
+      "name": "Dune",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1160419/img",
+      "background": "https://images.metahub.space/background/medium/tt1160419/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "01:03:00 · Spice harvester rescue. Track the flutter of the ornithopters above the harvester while the sand below starts to move. Use the 2021 film. Allow a couple of minutes for the rescue to build."
+    },
+    {
+      "id": "tt4425200",
+      "name": "John Wick: Chapter 2",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt4425200/img",
+      "background": "https://images.metahub.space/background/medium/tt4425200/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:54:00 · The catacombs. Listen for the echoes changing length as the action moves between stone corridors. Violent action with sharp gunfire. Start quietly."
+    },
+    {
+      "id": "tt1517451",
+      "name": "A Star Is Born",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1517451/img",
+      "background": "https://images.metahub.space/background/medium/tt1517451/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "00:00:00 · Black Eyes. Keep the lead voice centered in your attention as the guitar and audience fill the room. Choose the 2018 film and select Atmos. For a second song, try Shallow in the disc’s Musical Moments menu."
+    },
+    {
+      "id": "tt5034838",
+      "name": "Godzilla vs. Kong",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt5034838/img",
+      "background": "https://images.metahub.space/background/medium/tt5034838/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "00:44:28 · Depth charges. Listen for the change in pressure when the action drops underwater. Follow the low impact as it decays. Look for the call to help Kong on the carrier. Lower volume before the blasts."
+    },
+    {
+      "id": "tt2119532",
+      "name": "Hacksaw Ridge",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt2119532/img",
+      "background": "https://images.metahub.space/background/medium/tt2119532/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "01:08:30 · Naval bombardment. Follow the incoming shells from the ships to the ridge, then listen for the tails of the impacts. Graphic wartime violence. Expect sudden peaks."
+    },
+    {
+      "id": "tt1485796",
+      "name": "The Greatest Showman",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1485796/img",
+      "background": "https://images.metahub.space/background/medium/tt1485796/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:00:00 · The opening number. Pick out individual footfalls under the beat, then listen for the audience around the lead vocal. An AVS Forum member recommended this opening. Use the UHD Atmos mix."
+    },
+    {
+      "id": "tt0083658",
+      "name": "Blade Runner",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0083658/img",
+      "background": "https://images.metahub.space/background/medium/tt0083658/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "description": "00:00:00 · Los Angeles at night. Wait through the titles for the refinery skyline. Notice the distance between the flames and the passing spinner. Use The Final Cut on 4K UHD. Other cuts can have different soundtracks."
+    },
+    {
+      "id": "tt1454468",
+      "name": "Gravity",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1454468/img",
+      "background": "https://images.metahub.space/background/medium/tt1454468/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "00:09:10 · Drifting in orbit. Track a single radio voice as the view tumbles. Listen for continuous movement instead of jumps between speakers. Use Diamond Luxe or the 2024 Atmos Blu-ray. Check the track on older releases."
+    },
+    {
+      "id": "tt1631867",
+      "name": "Edge of Tomorrow",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1631867/img",
+      "background": "https://images.metahub.space/background/medium/tt1631867/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "00:18:00 · The first beach drop. Listen for the contrast between the enclosed aircraft and the sudden open air as the soldiers drop. Use the Atmos UHD. The original Blu-ray’s famous bass intro is a different mix."
+    },
+    {
+      "id": "tt1877830",
+      "name": "The Batman",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1877830/img",
+      "background": "https://images.metahub.space/background/medium/tt1877830/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "01:19:00 · The Batmobile chase. Separate the engine’s low growl from the rain, then follow the other vehicles crossing the road. Start at ignition and follow the chase through the tunnel."
+    },
+    {
+      "id": "tt8579674",
+      "name": "1917",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt8579674/img",
+      "background": "https://images.metahub.space/background/medium/tt8579674/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "01:07:00 · The night run. Listen for the flares overhead against the distant gunfire and changes in the street echoes. The night run ranked seventh. An earlier flyover in this film also ranked sixth."
+    },
+    {
+      "id": "tt3731562",
+      "name": "Kong: Skull Island",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt3731562/img",
+      "background": "https://images.metahub.space/background/medium/tt3731562/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:27:00 · Helicopters meet Kong. Follow the rotor pulses as the formation breaks up. Listen for a clear change in height and direction. Choose Atmos manually on UHD. The opening flyover also ranked 14th."
+    },
+    {
+      "id": "tt3890160",
+      "name": "Baby Driver",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt3890160/img",
+      "background": "https://images.metahub.space/background/medium/tt3890160/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:00:00 · The getaway. Follow the rhythm of the tires and gear shifts against the opening song without losing the beat. Choose the Sony UHD. The reviewed HD Blu-ray carries DTS-HD MA 5.1."
+    },
+    {
+      "id": "tt0120915",
+      "name": "Star Wars: Episode I – The Phantom Menace",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0120915/img",
+      "background": "https://images.metahub.space/background/medium/tt0120915/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "description": "00:59:50 · The podrace. Pick one engine by its pitch and follow it across the track, even as the other racers pass. Use an Atmos edition of Episode I. Look for the start of the race on Tatooine."
+    },
+    {
+      "id": "tt16311594",
+      "name": "F1: The Movie",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt16311594/img",
+      "background": "https://images.metahub.space/background/medium/tt16311594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "00:00:00 · 24 Hours of Daytona. Listen for changes in engine placement between the cockpit and trackside while the music holds steady. Start at the beginning and allow for studio logos."
+    },
+    {
+      "id": "tt12042730",
+      "name": "Project Hail Mary",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt12042730/img",
+      "background": "https://images.metahub.space/background/medium/tt12042730/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "01:44:10 · Time to go fishing. Listen for the quiet metallic details against the continuous engine sound. Can you still locate them? Late-story spoilers. This is John Bagby’s cue."
+    },
+    {
+      "id": "tt31193180",
+      "name": "Sinners",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt31193180/img",
+      "background": "https://images.metahub.space/background/medium/tt31193180/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "00:55:50 · The juke joint. Follow one instrument as the camera moves past the dancers. Hear it travel from the stage into the room. Mature content. Look for chapter 7 on UHD."
+    },
+    {
+      "id": "tt7286456",
+      "name": "Joker",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt7286456/img",
+      "background": "https://images.metahub.space/background/medium/tt7286456/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "00:40:05 · The social worker. Listen to the texture of both voices at normal conversation level. They should stay clear and anchored to the screen. A dialogue check from Sonos engineer Harry Jones."
+    },
+    {
+      "id": "tt6924650",
+      "name": "Midway",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt6924650/img",
+      "background": "https://images.metahub.space/background/medium/tt6924650/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "01:34:55 · Attack on the carriers. Follow the aircraft from the front of the room over your seat. Listen to where each pass ends. Combat sequence. Use the 2019 film."
+    },
+    {
+      "id": "tt15239678",
+      "name": "Dune: Part Two",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+      "background": "https://images.metahub.space/background/medium/tt15239678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "00:52:30 · The first ride. Listen for the rhythm of the thumper under the sand. Notice when the rumble becomes movement around the room. Use Part Two. Start at a comfortable level before the worm approaches."
+    }
+  ]
+}

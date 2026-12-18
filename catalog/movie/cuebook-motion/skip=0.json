@@ -1,0 +1,64 @@
+{
+  "metas": [
+    {
+      "id": "tt1677720",
+      "name": "Ready Player One",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1677720/img",
+      "background": "https://images.metahub.space/background/medium/tt1677720/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "00:12:24 · The first race. Follow the cars from the sides to the front. Listen for the coins scattering after a crash. Select English Atmos manually. The US UHD can start in DTS-HD MA 5.1."
+    },
+    {
+      "id": "tt1454468",
+      "name": "Gravity",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1454468/img",
+      "background": "https://images.metahub.space/background/medium/tt1454468/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "00:09:10 · Drifting in orbit. Track a single radio voice as the view tumbles. Listen for continuous movement instead of jumps between speakers. Use Diamond Luxe or the 2024 Atmos Blu-ray. Check the track on older releases."
+    },
+    {
+      "id": "tt1392190",
+      "name": "Mad Max: Fury Road",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1392190/img",
+      "background": "https://images.metahub.space/background/medium/tt1392190/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "00:00:00 · Voices in the desert. Close your eyes for the first voices. Notice how their positions shift before the engine takes over. The AVS Forum demo index lists this opening in TrueHD Atmos."
+    },
+    {
+      "id": "tt16311594",
+      "name": "F1: The Movie",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt16311594/img",
+      "background": "https://images.metahub.space/background/medium/tt16311594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "00:00:00 · 24 Hours of Daytona. Listen for changes in engine placement between the cockpit and trackside while the music holds steady. Start at the beginning and allow for studio logos."
+    },
+    {
+      "id": "tt0120915",
+      "name": "Star Wars: Episode I – The Phantom Menace",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0120915/img",
+      "background": "https://images.metahub.space/background/medium/tt0120915/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "description": "00:59:50 · The podrace. Pick one engine by its pitch and follow it across the track, even as the other racers pass. Use an Atmos edition of Episode I. Look for the start of the race on Tatooine."
+    },
+    {
+      "id": "tt0120815",
+      "name": "Saving Private Ryan",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0120815/img",
+      "background": "https://images.metahub.space/background/medium/tt0120815/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "description": "00:04:30 · Omaha Beach. Compare the sound above the waves with the underwater perspective. Listen for separate paths through the landing craft. Graphic combat and abrupt gunfire. Use the Atmos UHD."
+    }
+  ]
+}

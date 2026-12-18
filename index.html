@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101112">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Atmos Cuebook · Home theater demos</title>
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="font" href="title.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="guide-data.js" defer></script><script src="guide.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="./index.html"><img src="mark.svg" alt="" width="28" height="28">Atmos Cuebook</a>
+<nav><button id="about">Sources</button><button id="setup">Set up TV</button></nav></header>
+<main>
+<article id="cue" aria-label="Selected scene">
+<div class="still" aria-hidden="true"><img id="art" alt=""></div>
+<div class="copy">
+<h1 id="film"></h1>
+<div id="scene"></div>
+<div id="seek"><span>Seek to</span> <time id="clock"></time></div>
+<p id="listen"></p>
+<div id="actions"><button id="timer"></button><button id="reset" hidden>Reset</button><button id="next">Next scene <span aria-hidden="true">→</span></button></div>
+<div id="status" role="status"></div>
+<details id="info"><summary>Edition &amp; sources</summary><p id="note"></p><div id="links"></div><div id="apps"></div></details>
+</div>
+</article>
+<section class="program" aria-label="Movie collections">
+<div class="shelf"><select id="shelves" aria-label="Choose a collection"></select><span id="count"></span></div>
+<p id="description"></p>
+<div id="list"></div>
+</section>
+</main>
+<footer>Times vary by edition. Select the Atmos track and confirm the incoming signal on the receiver. <a href="scenes.csv" download>Download cue sheet</a></footer>
+<dialog id="modal"><form method="dialog"><button aria-label="Close" class="close">Close</button></form><div id="sheet"></div></dialog>
+<noscript>Enable JavaScript or download the <a href="scenes.csv">cue sheet</a>.</noscript>
+</body></html>

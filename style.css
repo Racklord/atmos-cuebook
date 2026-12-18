@@ -1,0 +1,81 @@
+@font-face{font-family:Barlow;src:url(title.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{color-scheme:dark;--base:#101112;--text:#fcf8f1;--dim:#b6b5b0;--gold:#efbc70;--rule:#363737;--mono:ui-monospace,'SFMono-Regular',Consolas,monospace;background:var(--base);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;scrollbar-color:#77736a var(--base);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+::selection{background:var(--gold);color:#101112}
+body{margin:0 auto;max-width:1650px}
+h1,h2,h3,p{margin:0}
+a{color:var(--gold);text-underline-offset:3px}
+button,select,input,summary{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button,select{background:transparent;border:none;padding:0;font-weight:600}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1:focus{outline:none}
+header,nav,.brand,#actions,.shelf,#seek,footer{display:flex;align-items:center}
+header,footer,.shelf{justify-content:space-between}
+header{padding:14px 3vw;border-bottom:1px solid var(--rule)}
+.brand{gap:11px;color:var(--text);text-decoration:none;font-weight:680;font-size:19px;letter-spacing:-.02em}
+nav{gap:22px;font-size:14px}
+nav button{min-height:42px}
+#setup,.close{border:1px solid #595854;border-radius:6px;padding:9px 15px}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(420px,1fr)}
+#cue{position:relative;isolation:isolate;min-height:calc(100svh - 133px);display:flex;align-items:end;background:#101112}
+.still{position:absolute;inset:0 0 auto;height:68%;z-index:-1;overflow:hidden;mask-image:linear-gradient(#000 0%,#000 15%,transparent 99%);opacity:.82}
+.still img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+.still img:not([src]){visibility:hidden}
+.copy{width:100%;padding:clamp(172px,30svh,380px) 4vw 26px 3vw;background:linear-gradient(0deg,#101112 0%,#101112 49%,rgba(16,17,18,.86) 62%,transparent 86%)}
+h1,h2{font-family:Barlow,sans-serif;font-weight:700;line-height:.96;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(52px,5.85vw,95px)}
+#scene{margin-top:13px;color:#d0ceca;font-size:16px;white-space:pre-wrap}
+#seek{margin-top:22px;gap:15px;color:var(--gold);font-weight:600;font-size:16px}
+#clock{font:500 clamp(29px,2.7vw,42px)/1 var(--mono);letter-spacing:-.035em}
+#listen{margin-top:14px;max-width:53ch;font-size:clamp(16px,1.26vw,21px);line-height:1.48;text-wrap:pretty}
+#actions{gap:18px;margin:25px 0 10px;flex-wrap:wrap}
+#actions button,.gold{min-height:46px;font-size:15px}
+#actions #timer,.gold{border-radius:6px;background:var(--gold);color:#1b1812;padding:12px 17px;font-variant-numeric:tabular-nums}
+#reset{color:var(--dim)}
+#status,footer{color:var(--dim);font-size:13px}
+details{margin-top:14px;font-size:14px}
+summary{padding:9px 0;font-weight:550}
+#note{color:var(--dim);max-width:59ch}
+#links a,#apps a,dialog a:not(p a){display:inline-block;padding:8px 0;margin-right:15px}
+#apps p{margin-top:8px}
+.program{padding:30px 3vw 18px 2.2vw;min-width:0}
+#shelves{font-size:clamp(22px,1.8vw,29px);letter-spacing:-.02em;max-width:calc(100% - 62px);field-sizing:content;min-height:42px;padding-right:5px}
+option{color:var(--text);background:var(--base);font-size:17px}
+#count{color:var(--dim);font-size:14px;white-space:nowrap}
+#description{font-size:14px;line-height:1.5;color:var(--dim);margin:10px 0 17px}
+#list{position:relative;max-height:max(490px,calc(100svh - 286px));overflow-y:auto;scrollbar-width:thin}
+.item{display:grid;grid-template-columns:24px 44px 1fr auto;align-items:center;gap:14px;width:100%;text-align:left;border-top:1px solid var(--rule);padding:13px 10px 13px 6px;font-size:16px;line-height:1.3;font-weight:400}
+.item:last-child{border-bottom:1px solid var(--rule)}
+.item:focus-visible{outline-offset:-2px}
+.item img{object-fit:cover;border-radius:3px;background:#2c2d2e}
+.seq,.meta time{font:14px var(--mono);color:var(--dim)}
+.meta{text-align:right}
+.item b{font-weight:620}
+.item small{display:block;color:var(--dim);font-size:13px;margin-top:5px;font-weight:400}
+.item[aria-pressed=true]{background:#28241f}
+.item[aria-pressed=true] b,.item[aria-pressed=true] .seq,.item[aria-pressed=true] time{color:var(--gold)}
+footer{padding:18px 3vw 24px;gap:20px;border-top:1px solid var(--rule)}
+footer a{flex-shrink:0}
+dialog{width:min(550px,94vw);max-height:88svh;background:#191a1b;color:var(--text);border:1px solid #4d4c48;border-radius:14px;padding:24px 26px 32px}
+dialog::backdrop{background:#000b}
+.close{float:right;margin-left:14px;font-size:14px}
+h2{font-size:42px;margin-bottom:18px}
+h3{font-size:18px;margin:22px 0 6px}
+dialog p{color:#d2cfca;margin:10px 0;font-size:15px}
+dialog input{display:block;width:100%;background:#0e0f10;color:var(--text);border:1px solid #595854;border-radius:6px;padding:12px;font-size:14px;margin-bottom:10px}
+@media(hover:hover){button:hover,summary:hover,a:hover{color:var(--gold)}.item:hover{background:#252525}#actions #timer:hover,.gold:hover{background:#ffcf89}}
+@media(max-width:1050px){.item{gap:10px;font-size:15px}.item small{font-size:12.5px}#actions{gap:14px}}
+@media(max-width:850px){
+ header{padding:9px 5vw}.brand{font-size:17px;gap:8px}.brand img{width:24px;height:24px}nav{gap:14px;font-size:13px}#setup{padding:7px 10px}
+ main{display:block}#cue{min-height:auto}.still{height:min(66vw,360px)}
+ .copy{padding:clamp(125px,35vw,220px) 5vw 8px;background:linear-gradient(0deg,#101112 0%,#101112 55%,transparent 88%)}
+ h1{font-size:clamp(42px,11.3vw,64px)}
+ #scene{font-size:14px;margin-top:10px}#seek{margin-top:17px}#clock{font-size:30px}
+ #listen{margin-top:12px;line-height:1.45}#actions{margin:18px 0 9px;gap:13px}
+ #actions button{font-size:14px}#actions #timer{padding:11px 13px}
+ #status{font-size:12px}details{margin-top:7px}
+ .program{border-top:1px solid var(--rule);padding:12px 5vw 18px}
+ #list{max-height:none;overflow:visible}.item{grid-template-columns:19px 36px 1fr auto;padding:10px 6px;gap:10px}.item img{width:36px;height:54px}.seq,.meta time{font-size:13px}
+ #description{margin:5px 0 13px}footer{padding:15px 5vw 35px;display:block}footer a{display:block;margin-top:10px}
+}
+@media(max-width:365px){.brand{font-size:15px}nav{gap:9px}.brand img{display:none}.item{grid-template-columns:17px 1fr auto}.item img{display:none}#actions{gap:8px}#actions button{font-size:13px}#actions #timer{padding-inline:9px}#shelves{font-size:20px}}

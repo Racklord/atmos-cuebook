@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt1856101",
+      "name": "Blade Runner 2049",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1856101/img",
+      "background": "https://images.metahub.space/background/medium/tt1856101/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:00:00 · Flight over the solar fields. Feel the first low notes settle, then separate the engine from the score as the aircraft crosses the fields. Start before the eye opens. Keep the volume modest through the first bass hit."
+    },
+    {
+      "id": "tt12042730",
+      "name": "Project Hail Mary",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt12042730/img",
+      "background": "https://images.metahub.space/background/medium/tt12042730/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "01:44:10 · Time to go fishing. Listen for the quiet metallic details against the continuous engine sound. Can you still locate them? Late-story spoilers. This is John Bagby’s cue."
+    },
+    {
+      "id": "tt1877830",
+      "name": "The Batman",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1877830/img",
+      "background": "https://images.metahub.space/background/medium/tt1877830/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "01:19:00 · The Batmobile chase. Separate the engine’s low growl from the rain, then follow the other vehicles crossing the road. Start at ignition and follow the chase through the tunnel."
+    },
+    {
+      "id": "tt15239678",
+      "name": "Dune: Part Two",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+      "background": "https://images.metahub.space/background/medium/tt15239678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "00:52:30 · The first ride. Listen for the rhythm of the thumper under the sand. Notice when the rumble becomes movement around the room. Use Part Two. Start at a comfortable level before the worm approaches."
+    },
+    {
+      "id": "tt5034838",
+      "name": "Godzilla vs. Kong",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt5034838/img",
+      "background": "https://images.metahub.space/background/medium/tt5034838/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "00:44:28 · Depth charges. Listen for the change in pressure when the action drops underwater. Follow the low impact as it decays. Look for the call to help Kong on the carrier. Lower volume before the blasts."
+    }
+  ]
+}

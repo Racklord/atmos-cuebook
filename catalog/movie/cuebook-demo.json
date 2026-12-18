@@ -1,0 +1,64 @@
+{
+  "metas": [
+    {
+      "id": "tt1677720",
+      "name": "Ready Player One",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1677720/img",
+      "background": "https://images.metahub.space/background/medium/tt1677720/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "00:12:24 · The first race. Follow the cars from the sides to the front. Listen for the coins scattering after a crash. Select English Atmos manually. The US UHD can start in DTS-HD MA 5.1."
+    },
+    {
+      "id": "tt1745960",
+      "name": "Top Gun: Maverick",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1745960/img",
+      "background": "https://images.metahub.space/background/medium/tt1745960/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "00:08:00 · Darkstar takeoff. Watch the guard shack. Follow the jet as the rumble builds, sweeps overhead and falls away. Seek back to 00:05:43 for the full setup. The mission near 01:34:50 ranked 11th on Reddit."
+    },
+    {
+      "id": "tt1856101",
+      "name": "Blade Runner 2049",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1856101/img",
+      "background": "https://images.metahub.space/background/medium/tt1856101/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:00:00 · Flight over the solar fields. Feel the first low notes settle, then separate the engine from the score as the aircraft crosses the fields. Start before the eye opens. Keep the volume modest through the first bass hit."
+    },
+    {
+      "id": "tt1454468",
+      "name": "Gravity",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1454468/img",
+      "background": "https://images.metahub.space/background/medium/tt1454468/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "00:09:10 · Drifting in orbit. Track a single radio voice as the view tumbles. Listen for continuous movement instead of jumps between speakers. Use Diamond Luxe or the 2024 Atmos Blu-ray. Check the track on older releases."
+    },
+    {
+      "id": "tt7286456",
+      "name": "Joker",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt7286456/img",
+      "background": "https://images.metahub.space/background/medium/tt7286456/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "00:40:05 · The social worker. Listen to the texture of both voices at normal conversation level. They should stay clear and anchored to the screen. A dialogue check from Sonos engineer Harry Jones."
+    },
+    {
+      "id": "tt31193180",
+      "name": "Sinners",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt31193180/img",
+      "background": "https://images.metahub.space/background/medium/tt31193180/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "00:55:50 · The juke joint. Follow one instrument as the camera moves past the dancers. Hear it travel from the stage into the room. Mature content. Look for chapter 7 on UHD."
+    }
+  ]
+}

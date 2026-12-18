@@ -1,0 +1,64 @@
+{
+  "metas": [
+    {
+      "id": "tt1745960",
+      "name": "Top Gun: Maverick",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1745960/img",
+      "background": "https://images.metahub.space/background/medium/tt1745960/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "00:08:00 · Darkstar takeoff. Watch the guard shack. Follow the jet as the rumble builds, sweeps overhead and falls away. Seek back to 00:05:43 for the full setup. The mission near 01:34:50 ranked 11th on Reddit."
+    },
+    {
+      "id": "tt1160419",
+      "name": "Dune",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1160419/img",
+      "background": "https://images.metahub.space/background/medium/tt1160419/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "01:03:00 · Spice harvester rescue. Track the flutter of the ornithopters above the harvester while the sand below starts to move. Use the 2021 film. Allow a couple of minutes for the rescue to build."
+    },
+    {
+      "id": "tt6924650",
+      "name": "Midway",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt6924650/img",
+      "background": "https://images.metahub.space/background/medium/tt6924650/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "01:34:55 · Attack on the carriers. Follow the aircraft from the front of the room over your seat. Listen to where each pass ends. Combat sequence. Use the 2019 film."
+    },
+    {
+      "id": "tt3731562",
+      "name": "Kong: Skull Island",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt3731562/img",
+      "background": "https://images.metahub.space/background/medium/tt3731562/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "00:27:00 · Helicopters meet Kong. Follow the rotor pulses as the formation breaks up. Listen for a clear change in height and direction. Choose Atmos manually on UHD. The opening flyover also ranked 14th."
+    },
+    {
+      "id": "tt1631867",
+      "name": "Edge of Tomorrow",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1631867/img",
+      "background": "https://images.metahub.space/background/medium/tt1631867/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "00:18:00 · The first beach drop. Listen for the contrast between the enclosed aircraft and the sudden open air as the soldiers drop. Use the Atmos UHD. The original Blu-ray’s famous bass intro is a different mix."
+    },
+    {
+      "id": "tt2119532",
+      "name": "Hacksaw Ridge",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt2119532/img",
+      "background": "https://images.metahub.space/background/medium/tt2119532/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "01:08:30 · Naval bombardment. Follow the incoming shells from the ships to the ridge, then listen for the tails of the impacts. Graphic wartime violence. Expect sudden peaks."
+    }
+  ]
+}
