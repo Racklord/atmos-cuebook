@@ -1,0 +1,210 @@
+[
+  {
+    "id": "movies-atmos-cuebook-v1",
+    "title": "Movies",
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "backdropImageUrl": "https://images.metahub.space/background/medium/tt1677720/img",
+    "folders": [
+      {
+        "id": "folder-cuebook-all",
+        "title": "Top Atmos Movies",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1856101/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-all"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-all"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-demo",
+        "title": "10-minute demo",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1677720/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-demo"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-demo"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-vote",
+        "title": "AVForums vote",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt6644200/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-vote"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-vote"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-threads",
+        "title": "Reddit favorites",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1392190/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-threads"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-threads"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-height",
+        "title": "Overhead",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1745960/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-height"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-height"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-motion",
+        "title": "Surround movement",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1454468/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-motion"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-motion"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-bass",
+        "title": "Deep bass",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt12042730/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-bass"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-bass"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-detail",
+        "title": "Quiet detail",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt7286456/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-detail"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-detail"
+          }
+        ]
+      },
+      {
+        "id": "folder-cuebook-music",
+        "title": "Music & vocals",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt31193180/img",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-music"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "io.github.racklord.atmoscuebook",
+            "type": "movie",
+            "catalogId": "cuebook-music"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -52,6 +52,116 @@
         ]
       },
       {
+        "id": "folder-nuvio-trending-movies",
+        "title": "Trending",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "trending-movies"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "trending-movies"
+          }
+        ]
+      },
+      {
+        "id": "folder-nuvio-popular-movies",
+        "title": "Popular",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "popular-movies"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "popular-movies"
+          }
+        ]
+      },
+      {
+        "id": "folder-nuvio-new-and-upcoming-movies",
+        "title": "New & upcoming",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "new-and-upcoming-movies"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "new-and-upcoming-movies"
+          }
+        ]
+      },
+      {
+        "id": "folder-nuvio-critically-acclaimed-movies",
+        "title": "Critically acclaimed",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "critically-acclaimed-movies"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "critically-acclaimed-movies"
+          }
+        ]
+      },
+      {
+        "id": "folder-nuvio-family-movies",
+        "title": "Family",
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+        "hideTitle": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "family-movies"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "type": "movie",
+            "catalogId": "family-movies"
+          }
+        ]
+      },
+      {
         "id": "folder-cuebook-vote",
         "title": "AVForums vote",
         "tileShape": "LANDSCAPE",
